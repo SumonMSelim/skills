@@ -2,8 +2,8 @@
 
 ```text
 Risk     Data we send today can be recorded and decrypted later.
-Deadline NIST: RSA and elliptic curves deprecated after 2030, disallowed
-         after 2035. EU: high-risk systems by end of 2030.
+Deadline NIST: no new keys or signatures on P-256 or Ed25519 after 2027.
+         RSA and P-384 deprecated after 2028. Hybrid PQ key exchange is fine.
 Status   AWS supports post-quantum TLS. Whether we use it depends on our
          clients and settings. Today: [what the first scan found].
 Plan     Discover, prioritize, remediate, verify. Key exchange first.

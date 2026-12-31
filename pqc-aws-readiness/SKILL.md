@@ -65,8 +65,8 @@ own services, and partners.
 
     scripts/pqscope.sh prioritize -in /out/inventory.cbom.json -csv /out/register.csv
 
-Tiers: P1 confidentiality with shelf life of 10+ years **or unknown** (target end of 2030), P2
-confidentiality under 10 years (2035), P3 signatures and certificates (own track). Use
+Tiers: P1 confidentiality with shelf life of 10+ years **or unknown** (target end of 2027), P2
+confidentiality under 10 years (end of 2028), P3 signatures and certificates (own track). Use
 `templates/tagging.md` to propose `pqc:shelf-life` and `pqc:owner` tags. Propose the tags as an
 IaC diff for the owners; never guess a shelf life and never tag resources directly without
 approval. The register's `decision` and `review_date` columns are for owners.

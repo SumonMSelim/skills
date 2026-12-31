@@ -1,4 +1,4 @@
-# Facts (snapshot, last checked 2026-12-24)
+# Facts (snapshot, last checked 2026-12-31)
 
 Re-verify before advising. Every line links to the page it came from. Where a line says "lab",
 it was tested in an AWS account on that date, in eu-west-1.
@@ -7,7 +7,9 @@ it was tested in an AWS account on that date, in eu-west-1.
 
 | Source | What it says |
 |---|---|
-| [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) (final, Oct 2026) | RSA and elliptic-curve algorithms deprecated after 2030, disallowed after 2035. "Systems that protect data with long-term confidentiality needs warrant the earliest transitions." |
+| [NIST transition schedule](https://csrc.nist.gov/projects/crypto-transitions/timelines) (30 Dec 2026, supersedes the IR 8547 dates) | Curves under 384 bits (P-256, Ed25519, ECDH P-256) deprecated now; new signatures and new key establishment disallowed after 31 Dec 2027. RSA 2048+, P-384, P-521 and Ed448 deprecated after 31 Dec 2028, disallowed from 2033. General disallowance of quantum-vulnerable algorithms planned after 2032. Verifying existing signatures stays allowed as legacy use. A disallowed scheme "can still be one input to an approved composite (hybrid)" key establishment with ML-KEM, so `X25519MLKEM768` stays fine. |
+| [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) (final, Oct 2026) | "Systems that protect data with long-term confidentiality needs warrant the earliest transitions." Its 2030 and 2035 dates are superseded. |
+| [Chrome root program](https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o) (3 Dec 2026) | From 15 Mar 2027, Chrome rejects TLS chains with a P-256 key in any CA certificate (root, intermediate or cross-sign). Leaf keys are not affected yet. |
 | [EU roadmap](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography) (Jun 2025) | High risk "if compromising confidentiality after 10 years or more would still cause significant damage": migrate by end of 2030. Medium risk by 2035. |
 | US OMB M-26-15 (Jun 2026) | Key exchange 2028 to 2030, signatures 2031. A "dynamic, continuously updated inventory" as a CBOM. "Ensure all systems are cryptographically agile." |
 | [UK NCSC](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines) | Discovery by 2028, priority migration by 2031, all by 2035. |
